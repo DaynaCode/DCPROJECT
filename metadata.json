@@ -1,0 +1,6 @@
+{
+  "name": "Creative Agency Website",
+  "description": "A premium luxury digital creative agency website featuring Swiss editorial design, high-contrast layouts, smooth motion, and showcase portfolios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
