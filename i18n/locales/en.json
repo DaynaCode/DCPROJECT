@@ -1,0 +1,176 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "works": "Works",
+    "contact": "Contact",
+    "startProject": "START PROJECT",
+    "studioSections": "STUDIO SECTIONS",
+    "letsCollaborate": "LET'S COLLABORATE",
+    "toggleMenu": "Toggle menu"
+  },
+  "footer": {
+    "manifesto": "We design and build bespoke digital environments for progressive brands seeking distinct spatial and screen identities.",
+    "sections": "SECTIONS",
+    "connect": "CONNECT",
+    "generalInquiries": "GENERAL INQUIRIES",
+    "address": "Zürich, Switzerland",
+    "addressLine2": "Sihlquai 125, 8005 CH",
+    "privacy": "PRIVACY",
+    "terms": "TERMS",
+    "cookies": "COOKIES",
+    "copyright": "AURA CREATIVE STUDIO. ALL RIGHTS RESERVED."
+  },
+  "common": {
+    "viewCaseStudy": "VIEW CASE STUDY",
+    "exploreServices": "EXPLORE SERVICES",
+    "backToWorks": "BACK TO ALL WORKS",
+    "nextCaseStudy": "NEXT CASE STUDY",
+    "upNext": "UP NEXT",
+    "letsWorkTogether": "LET'S WORK TOGETHER"
+  },
+  "categories": {
+    "all": "All",
+    "branding": "Branding",
+    "digital-products": "Digital Products",
+    "web": "Web"
+  },
+  "home": {
+    "badge": "SWISS DIGITAL STUDIO",
+    "headline1": "We create digital",
+    "headline2": "experiences",
+    "headline3": "that inspire.",
+    "subtitle": "A creative studio focused on branding, digital products and immersive web experiences.",
+    "ctaStart": "START A PROJECT",
+    "ctaWork": "VIEW OUR WORK",
+    "scroll": "SCROLL",
+    "introHeading": "We combine strategy, design and technology to build meaningful digital experiences that establish new industry standards.",
+    "aboutLabel": "ABOUT OUR STUDIO",
+    "aboutText": "Founded with the desire to bridge pristine Swiss typography and absolute digital engineering. We build cohesive visual ecosystems across screens, materials, and installations.",
+    "readStory": "READ OUR STORY",
+    "portfolioLabel": "PORTFOLIO SHOWCASE",
+    "portfolioHeading": "Featured Projects",
+    "exploreWorks": "EXPLORE ALL WORKS",
+    "expertiseLabel": "OUR EXPERTISE",
+    "expertiseHeading": "Core Capabilities",
+    "expertiseText": "We craft beautiful architectural layouts, design systems, and fast code structures that amplify value.",
+    "processLabel": "PROJECT WORKFLOW",
+    "processHeading": "Our Process",
+    "processText": "A transparent, meticulous layout timeline focused on strategic alignments and pristine digital delivery.",
+    "philosophyLabel": "STUDIO PHILOSOPHY",
+    "quote": "Great design creates emotions before it creates interactions.",
+    "quoteCite": "Evelyn Vanz / Creative Director",
+    "ctaHeading": "Have a project in mind?"
+  },
+  "about": {
+    "narrativeLabel": "THE STUDIO NARRATIVE",
+    "heroHeading": "We are a creative studio building digital futures.",
+    "storyHeading": "Our Story",
+    "storyP1": "AURA emerged from a shared visual vision: that the digital world deserved the same spatial restraint, typographic precision, and structural rigor found in high-end Swiss print design.",
+    "storyP2": "Over the years, we have transitioned from a boutique design bureau to an international hybrid studio, integrating advanced interactive technology and high-performance frontend engineering. We partner with progressive global clients to develop brand identities, mobile applications, interactive WebGL showcases, and physical exhibition structures.",
+    "milestonesLabel": "OUR MILESTONES",
+    "milestonesHeading": "Chronicle & Growth",
+    "squadLabel": "THE SQUAD",
+    "teamHeading": "The Creative Team",
+    "beliefsLabel": "CORE BELIEFS",
+    "valuesHeading": "Our Values",
+    "valueCreativityTitle": "Creativity",
+    "valueCreativityText": "We reject the generic. We believe that distinct visual artistry paired with meticulous layout is the highest value a brand can hold.",
+    "valueInnovationTitle": "Innovation",
+    "valueInnovationText": "We experiment at the absolute fringe of technology. We engineer WebGL layouts and interactive models that redefine physical and digital borders.",
+    "valueQualityTitle": "Quality",
+    "valueQualityText": "We operate under severe standards of craft. Sub-second performance, bulletproof layouts, and type tracking are never compromised.",
+    "ctaHeading": "Ready to construct standard-defining work?",
+    "ctaButton": "LET'S START A PROJECT"
+  },
+  "services": {
+    "label": "STUDIO SERVICES",
+    "heroHeading": "We shape distinct identities and high-performing systems.",
+    "capability": "CAPABILITY",
+    "specializedScope": "SPECIALIZED SCOPE:",
+    "ctaHeading": "Seeking tailored capabilities?",
+    "ctaText": "We design structured integrations and bespoke layouts to match complex, high-performance brand scopes perfectly. Let's draft your project strategy together.",
+    "ctaButton": "ENGAGE OUR STUDIO"
+  },
+  "works": {
+    "label": "STUDIO PORTFOLIO",
+    "heroHeading": "Selected works defining visual standards.",
+    "emptyState": "NO PROJECTS FOUND IN THIS CATEGORY.",
+    "ctaHeading": "Inspired by our visual works?",
+    "ctaButton": "DISCUSS YOUR PROJECT"
+  },
+  "caseStudy": {
+    "categoryPrefix": "CASE STUDY",
+    "client": "CLIENT",
+    "year": "YEAR",
+    "category": "CATEGORY",
+    "coreServices": "CORE SERVICES",
+    "challengeLabel": "THE CHALLENGE",
+    "challengeHeading": "Reimagining Value Foundations",
+    "strategyLabel": "OUR STRATEGY",
+    "strategyHeading": "Architectural Restraint",
+    "metricsLabel": "METRICS SUMMARY",
+    "metricsHeading": "Core Performance Outcomes",
+    "systemLabel": "SYSTEM DESIGN",
+    "systemHeading": "The Construction Steps",
+    "phase": "PHASE",
+    "galleryLabel": "EXHIBIT PORTFOLIO",
+    "galleryHeading": "Aura Art Gallery"
+  },
+  "contact": {
+    "label": "GET IN TOUCH",
+    "heroHeading": "Let's build something remarkable.",
+    "channelsLabel": "STUDIO CHANNELS",
+    "generalInquiries": "GENERAL INQUIRIES",
+    "callOfficers": "CALL OUR OFFICERS",
+    "headquarters": "SWISS HEADQUARTERS",
+    "hqLine1": "AURA Creative Studio AG",
+    "hqLine2": "Sihlquai 125, 8005 CH",
+    "hqLine3": "Zürich, Switzerland",
+    "socialLabel": "SOCIAL NETWORKS",
+    "nameLabel": "YOUR NAME *",
+    "namePlaceholder": "Evelyn Vanz",
+    "emailLabel": "EMAIL ADDRESS *",
+    "emailPlaceholder": "evelyn.vanz{'@'}studio.com",
+    "companyLabel": "COMPANY NAME",
+    "companyPlaceholder": "Vanz International",
+    "projectTypeLabel": "PROJECT TYPE",
+    "messageLabel": "PROJECT BRIEF / MESSAGE *",
+    "messagePlaceholder": "Tell us about the project goals, metrics, visual aesthetic, and schedule...",
+    "submitting": "TRANSMITTING...",
+    "submit": "SEND BRIEF",
+    "requiredFieldsAlert": "Please fill out all required fields.",
+    "successHeading": "Brief Received Successfully",
+    "successText": "Your strategic details have been transmitted directly to our creative directors. We will contact you within 24 working hours.",
+    "sendAnother": "SEND ANOTHER BRIEF",
+    "projectTypes": {
+      "branding": "Branding",
+      "uiUx": "UI/UX Design",
+      "webDev": "Web Development",
+      "creativeTech": "Creative Technology"
+    }
+  },
+  "seo": {
+    "home": {
+      "title": "AURA Creative Studio — Branding, UI/UX & Web Development",
+      "description": "AURA is a Swiss-inspired creative studio crafting premium brand identities, digital products, and immersive web experiences for progressive companies."
+    },
+    "about": {
+      "title": "About Us",
+      "description": "Discover the story, values, timeline, and creative team behind AURA — a Swiss digital studio building meaningful brand and product experiences."
+    },
+    "services": {
+      "title": "Services",
+      "description": "Explore AURA's core capabilities: brand strategy, UI/UX design, web development, and creative technology built for progressive brands."
+    },
+    "works": {
+      "title": "Works",
+      "description": "Browse AURA's selected portfolio of branding, digital product, and web projects defining new visual standards."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Get in touch with AURA Creative Studio to start your next branding, UI/UX, or web development project."
+    }
+  }
+}

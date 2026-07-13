@@ -1,14 +1,8 @@
-/**
- * @license
- * SPDX-License-Identifier: Apache-2.0
- */
-
-export type PageId = 'home' | 'about' | 'services' | 'works' | 'contact' | 'casestudy';
-
 export interface Project {
   id: string;
   title: string;
   category: string;
+  categorySlug: 'branding' | 'digital-products' | 'web';
   year: string;
   image: string;
   client: string;
